@@ -1,4 +1,4 @@
-## Interface: 120105, 50504
+## Interface: 120107, 50504
 ## Title: Feed Tillers
 ## Notes: Tells you the Tiller, what food they like, and if you have fed them today for the quests A Dish for ...
 ## Notes-deDE: @localization(locale="deDE", key="Description", namespace="ToC")@
@@ -37,7 +37,7 @@
 
 ## SavedVariables: FeedTillersDB
 
-## OptionalDeps: LibStub, CallbackHandler-1.0, LibQTip-2.0, LibDataBroker-1.1, TomTom
+## OptionalDeps: LibQTip-2.0, LibDataBroker-1.1, TomTom
 
 Libs\LibStub\LibStub.lua
 Libs\CallbackHandler-1.0\CallbackHandler-1.0.xml
